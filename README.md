@@ -8,7 +8,7 @@
 
 <br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/janith-warapitiya) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/janith-warapitiya/) 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/janith230528)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=janith230528&color=2F9EE0&style=for-the-badge&label=PROFILE+VIEWS)
@@ -122,7 +122,7 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Janith_Chamodya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/janith-warapitiya)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Janith_Chamodya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/janith-warapitiya/)
 [![GitHub](https://img.shields.io/badge/GitHub-janith230528-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/janith230528) 
 
 </div>
